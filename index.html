@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de Asesoría para tu Emprendimiento | UNICEBA</title>
+<style>
+:root {
+  --navy: #0A1F3F; --gold: #C8963E; --vanilla: #F5F0E6;
+  --white: #fff; --gray-50: #f7f8fa; --gray-100: #f0f1f3;
+  --gray-200: #e2e4e8; --gray-300: #cdd0d5; --gray-500: #6b7280;
+  --gray-700: #374151; --gray-900: #111827;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+  color:var(--gray-700);background:var(--gray-50);
+  line-height:1.65;font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ======== COVER ======== */
+.cover{
+  background:linear-gradient(160deg,var(--navy)0%,#152E54 50%,var(--navy)100%);
+  min-height:100vh;display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:3rem 1.5rem;position:relative;overflow:hidden
+}
+.cover::before{
+  content:'';position:absolute;top:-40%;right:-15%;
+  width:min(700px,80vw);height:min(700px,80vw);border-radius:50%;
+  background:radial-gradient(circle,rgba(200,150,62,.07)0%,transparent 70%)
+}
+.cover::after{
+  content:'';position:absolute;bottom:-30%;left:-20%;
+  width:min(500px,60vw);height:min(500px,60vw);border-radius:50%;
+  background:radial-gradient(circle,rgba(200,150,62,.04)0%,transparent 70%)
+}
+.cover-content{position:relative;z-index:1;max-width:700px;width:100%}
+.cover-uni{
+  font-size:.8rem;font-weight:600;letter-spacing:.5em;
+  color:var(--gold);margin-bottom:2.5rem;text-transform:uppercase
+}
+.cover h1{
+  font-size:clamp(1.8rem,5vw,2.8rem);font-weight:800;color:var(--white);
+  margin-bottom:.4rem;letter-spacing:-.02em;line-height:1.15
+}
+.cover h2{
+  font-size:clamp(.95rem,2.5vw,1.25rem);font-weight:400;
+  color:var(--gold);font-style:italic;margin-bottom:1.5rem
+}
+.cover-line{width:60px;height:3px;background:var(--gold);margin:0 auto 2rem}
+.cover-sub{
+  font-size:.92rem;color:rgba(255,255,255,.55);margin-bottom:2.5rem;
+  max-width:480px;margin-left:auto;margin-right:auto
+}
+.cover-info{
+  display:flex;gap:1rem 2rem;justify-content:center;flex-wrap:wrap;
+  color:rgba(255,255,255,.5);font-size:.78rem
+}
+.cover-info span{white-space:nowrap}
+.cover-info strong{color:var(--gold);font-weight:600}
+.cover-badges{
+  display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:2rem
+}
+.cover-badges span{
+  border:1px solid rgba(200,150,62,.35);color:var(--gold);
+  padding:.35rem 1.3rem;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase
+}
+
+/* ======== PAGE ======== */
+.page{
+  max-width:920px;margin:0 auto;padding:1.8rem 1.2rem 2.5rem
+}
+
+/* ======== SECTIONS ======== */
+.section{
+  background:var(--white);border-radius:14px;padding:2rem 2rem;
+  box-shadow:0 1px 4px rgba(0,0,0,.05),0 0 0 1px rgba(0,0,0,.03);
+  margin-bottom:1.8rem
+}
+@media print{.section{box-shadow:none;border:1px solid var(--gray-200);page-break-inside:avoid}}
+.sec-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:36px;height:36px;border-radius:9px;background:var(--navy);
+  color:var(--white);font-weight:800;font-size:.95rem;margin-bottom:.6rem
+}
+.section h2{font-size:1.4rem;font-weight:700;color:var(--gray-900);margin-bottom:.3rem}
+.sec-desc{color:var(--gray-500);font-size:.8rem;margin-bottom:1rem}
+.section h3{
+  font-size:1rem;font-weight:600;color:var(--navy);margin:1.2rem 0 .35rem;
+  padding-bottom:.2rem;border-bottom:2px solid var(--gold);display:inline-block
+}
+
+.hook{
+  background:var(--vanilla);border-left:4px solid var(--gold);padding:.85rem 1.1rem;
+  margin-bottom:1rem;font-size:.9rem;color:var(--navy);font-weight:600;font-style:italic
+}
+.section ol,.section ul{padding-left:1.5rem;margin-bottom:.6rem;font-size:.88rem}
+.section li{margin-bottom:.35rem;color:var(--gray-700)}
+.example{
+  background:var(--vanilla);border-left:4px solid var(--gold);
+  padding:.7rem 1rem;margin:.6rem 0;font-size:.82rem
+}
+.example .exl{
+  font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;
+  color:var(--gold);font-weight:700;margin-bottom:.2rem
+}
+.example em{color:var(--gray-700)}
+.tip{
+  background:rgba(10,31,63,.035);border-left:4px solid var(--navy);
+  padding:.7rem 1rem;margin:.6rem 0;font-size:.82rem;color:var(--navy)
+}
+
+/* ======== TABLES ======== */
+.reft{width:100%;border-collapse:collapse;font-size:.82rem;margin:.5rem 0}
+.reft th{
+  background:var(--navy);color:var(--white);padding:.4rem .7rem;
+  text-align:left;font-weight:600;font-size:.68rem;letter-spacing:.05em;text-transform:uppercase
+}
+.reft td{padding:.35rem .7rem;border-bottom:1px solid var(--gray-200)}
+.reft .rl{font-weight:600;color:var(--navy)}
+
+/* FODA */
+.foda-wrap{overflow-x:auto;margin:1rem 0}
+.foda-table{width:100%;max-width:640px;border-collapse:collapse;margin:0 auto}
+.foda-table td{
+  border:1.2px solid var(--navy);padding:.6rem .7rem;text-align:center;
+  font-size:.78rem;vertical-align:top;background:var(--white)
+}
+.foda-table .fh{background:var(--navy);color:var(--white);font-weight:700;font-size:.8rem;padding:.45rem}
+.foda-table .fp{background:var(--vanilla);font-weight:700;color:#1a6b1a;font-size:.78rem}
+.foda-table .fn{background:var(--vanilla);font-weight:700;color:#8b1a1a;font-size:.78rem}
+.foda-table .fs{font-size:.65rem;color:var(--gray-500);display:block;font-weight:400}
+
+/* PORTER */
+.porter-wrap{overflow-x:auto;margin:.8rem 0}
+.porter-table{width:100%;max-width:560px;border-collapse:collapse;margin:0 auto}
+.porter-table td{
+  border:1.2px solid var(--navy);padding:.5rem .6rem;text-align:center;
+  font-size:.78rem;background:var(--white)
+}
+.porter-table .ph{background:var(--navy);color:var(--white);font-weight:600;font-size:.68rem;letter-spacing:.03em}
+.porter-table .ps{background:var(--vanilla);font-weight:600;color:var(--navy);font-size:.76rem}
+
+/* RUBRIC */
+.rubric-wrap{overflow-x:auto;margin:.5rem 0}
+.rubric{width:100%;min-width:600px;border-collapse:collapse;font-size:.75rem}
+.rubric th{
+  background:var(--navy);color:var(--white);padding:.45rem .45rem;text-align:center;
+  font-weight:600;font-size:.68rem;letter-spacing:.03em
+}
+.rubric td{border:.5px solid var(--gray-200);padding:.4rem .45rem;vertical-align:top;background:var(--white)}
+.rubric td.crit{background:var(--vanilla);font-weight:600;color:var(--navy);text-align:center;font-size:.73rem;vertical-align:middle}
+.rubric td.pts{text-align:center;font-weight:700;vertical-align:middle}
+.rubric .tot td{background:var(--navy);color:var(--white);font-weight:700;text-align:center;font-size:.8rem}
+
+/* ======== ORGANIGRAMA (CSS-drawn) ======== */
+.org{display:flex;flex-direction:column;align-items:center;margin:1rem 0;min-width:max-content}
+.org-row{display:flex;align-items:flex-start;justify-content:center}
+.org-box{
+  border:1.5px solid var(--navy);background:var(--white);
+  padding:.45rem .9rem;font-size:.78rem;font-weight:600;color:var(--navy);
+  text-align:center;white-space:nowrap;line-height:1.35
+}
+.org-box.top{border-color:var(--gold);font-size:.82rem}
+.org-vline{width:1.5px;background:var(--gold)}
+.org-hline{height:1.5px;background:var(--gold)}
+.org-spacer{flex-shrink:0}
+.org-label{font-size:.72rem;color:var(--gray-500);font-style:italic;text-align:center;margin-top:.5rem}
+
+/* ======== BOXES ======== */
+.next-box{
+  background:var(--vanilla);border-left:4px solid var(--gold);
+  padding:.8rem 1rem;margin-top:.8rem;font-size:.85rem;color:var(--gray-700)
+}
+.next-box b{color:var(--navy)}
+.foot{
+  text-align:center;margin-top:1rem;padding-top:.8rem;
+  border-top:1px solid var(--gray-200);font-size:.72rem;color:var(--gray-500);font-style:italic
+}
+
+/* ======== RESPONSIVE ======== */
+@media(max-width:768px){
+  .page{padding:1rem .6rem 1.5rem}
+  .section{padding:1.3rem 1.1rem;border-radius:10px}
+  .section h2{font-size:1.2rem}
+  .cover{padding:2.5rem 1rem}
+  .cover-uni{margin-bottom:1.8rem}
+  .cover h1{font-size:1.6rem}
+  .cover h2{font-size:.9rem}
+  .cover-line{margin-bottom:1.3rem}
+  .cover-sub{font-size:.82rem;margin-bottom:1.5rem}
+  .cover-info{gap:.5rem 1rem;font-size:.7rem}
+  .section ol,.section ul{font-size:.82rem;padding-left:1.2rem}
+  .org{overflow-x:auto;align-items:flex-start;padding:0 .5rem}
+}
+@media(max-width:480px){
+  body{font-size:14px}
+  .section{padding:1rem .8rem}
+  .org-box{font-size:.7rem;padding:.3rem .5rem}
+  .org-box.top{font-size:.74rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ======== COVER ======== -->
+<div class="cover">
+<div class="cover-content">
+<div class="cover-uni">U N I C E B A</div>
+<h1>Guía de Asesoría<br>para tu Emprendimiento</h1>
+<h2>Avance 1 — Planeación y Organización</h2>
+<div class="cover-line"></div>
+<p class="cover-sub">Preguntas clave para desarrollar los fundamentos estratégicos y estructurales de tu proyecto empresarial</p>
+<div class="cover-info">
+<span><strong>Materia</strong> Proceso Administrativo — LNI0206</span>
+<span><strong>Titular</strong> Ing. Rodolfo Ramírez López</span>
+</div>
+<div class="cover-info" style="margin-top:.5rem">
+<span><strong>Periodo</strong> Julio – Diciembre 2026</span>
+<span><strong>Programa</strong> Lic. Negocios Internacionales</span>
+</div>
+<div class="cover-badges"><span>Planeación</span><span>Organización</span></div>
+</div>
+</div>
+
+<!-- ======== CONTENT ======== -->
+<div class="page">
+
+<!-- SECCIÓN 1 -->
+<div class="section" id="s1">
+<div class="sec-num">1</div>
+<h2>Fundamentación de la Empresa</h2>
+<div class="sec-desc">Sesiones 1–2 (1.1–1.3) · Concepto, clasificación y objetivos empresariales</div>
+
+<div class="hook">¿Por qué el mundo necesita tu empresa? Define con claridad qué problema resuelves y para quién.</div>
+
+<h3>Preguntas guía</h3>
+<ol>
+<li>¿Cuál es el nombre de tu empresa y por qué lo elegiste? ¿Qué transmite ese nombre?</li>
+<li>¿A qué se dedica tu empresa? Descríbelo en una sola frase, como si tuvieras 15 segundos para convencer a un inversionista.</li>
+<li>¿Qué necesidad o problema específico resuelve tu producto o servicio? ¿Por qué nadie lo ha resuelto bien todavía?</li>
+<li>¿Quién es tu cliente ideal? Sé específico: edad, ubicación, nivel socioeconómico, hábitos, estilo de vida.</li>
+<li>¿Por qué tú y no alguien más? ¿Qué conocimiento, experiencia o recurso único tienes desde el día 1?</li>
+<li>¿Cómo clasificarías tu empresa según los 4 criterios? Justifica cada elección (usa la tabla de referencia).</li>
+<li>¿Qué beneficio concreto aporta tu empresa a la sociedad? → Objetivo de servicio</li>
+<li>¿Cómo impacta tu empresa a empleados, comunidad o medio ambiente? → Objetivo social</li>
+<li>¿Cuál es tu meta económica principal para los primeros 2 años? → Objetivo económico</li>
+<li>¿En qué sector o industria compites y cuáles son sus tendencias actuales?</li>
+</ol>
+
+<div class="example">
+<div class="exl">Ejemplo</div>
+<em>«Café Oaxaca» es una cafetería de especialidad con grano 100% mexicano de comercio justo. Objetivo social: apoyar a 50 productores locales pagando 40% arriba del precio de mercado.</em>
+</div>
+
+<table class="reft">
+<tr><th>Criterio</th><th>Opciones</th></tr>
+<tr><td class="rl">Tamaño</td><td>Micro · Pequeña · Mediana · Grande</td></tr>
+<tr><td class="rl">Giro</td><td>Industrial · Comercial · Servicios</td></tr>
+<tr><td class="rl">Capital</td><td>Pública · Privada · Mixta</td></tr>
+<tr><td class="rl">Ámbito</td><td>Local · Nacional · Internacional</td></tr>
+</table>
+</div>
+
+<!-- SECCIÓN 2 -->
+<div class="section" id="s2">
+<div class="sec-num">2</div>
+<h2>Planeación Estratégica</h2>
+<div class="sec-desc">Sesión 4 (2.1–2.2) · Visión, misión, valores, objetivos SMART y análisis FODA</div>
+
+<div class="hook">¿Sabes hacia dónde va tu empresa en los próximos 10 años? La planeación estratégica es tu brújula. Sin ella, cualquier camino parece correcto.</div>
+
+<h3>Visión</h3>
+<ol>
+<li>¿Qué quieres que sea tu empresa en 5 o 10 años? Imagina el futuro más ambicioso pero alcanzable.</li>
+<li>Si una revista de negocios publicara un artículo sobre tu empresa en 2031, ¿qué titular te gustaría leer?</li>
+<li>¿Es tu visión inspiradora o suena a cliché corporativo vacío?</li>
+</ol>
+
+<h3>Misión</h3>
+<ol>
+<li>¿Qué hace tu empresa exactamente? (producto o servicio principal)</li>
+<li>¿Para quién lo hace? Define a tu mercado objetivo en una línea.</li>
+<li>¿Cómo lo hace? ¿Qué te diferencia de cualquier otro competidor?</li>
+<li>¿Por qué existe tu empresa más allá de generar utilidades?</li>
+<li>Resume tu misión en 20 palabras o menos. Si necesitas más, no la has entendido.</li>
+</ol>
+
+<h3>Valores Organizacionales</h3>
+<ol>
+<li>¿En qué principios no estás dispuesto a ceder, aunque pierdas una venta?</li>
+<li>¿Cómo quieres que te describan tus clientes después de interactuar con tu empresa?</li>
+<li>¿Qué comportamientos serían motivo de despido inmediato en tu organización?</li>
+<li>Elige y describe al menos 5 valores. Tip: clasifícalos en éticos, operativos, sociales, de cliente y de sostenibilidad.</li>
+</ol>
+
+<h3>Objetivos SMART</h3>
+<ol>
+<li>¿Cuáles son las 3 metas más importantes que debes alcanzar en tu primer año?</li>
+<li>Para cada meta verifica: ¿Es Específica? ¿Medible? ¿Alcanzable? ¿Relevante? ¿Tiene un Tiempo definido?</li>
+<li>¿Cuánto necesitas vender para ser rentable? ¿En cuánto tiempo?</li>
+<li>¿Hay metas de equipo, cobertura geográfica, reconocimiento de marca o impacto social?</li>
+</ol>
+
+<div class="example">
+<div class="exl">Ejemplo de objetivo SMART</div>
+<em>«Alcanzar 500 clientes recurrentes en la CDMX antes del 31 de diciembre de 2027, con una tasa de recompra mínima del 40% trimestral.»</em>
+</div>
+
+<h3>Análisis FODA</h3>
+<div class="hook">Conoce tu terreno antes de avanzar. Sé brutalmente honesto con tus debilidades: es lo que más te hará crecer.</div>
+<ol>
+<li><b>Fortalezas</b> (Interno +): ¿Qué haces mejor que nadie? ¿Qué recursos, contactos o activos únicos posees? ¿Por qué te eligen?</li>
+<li><b>Debilidades</b> (Interno −): ¿Qué te falta mejorar? ¿En qué te superan los competidores? ¿Tienes capital suficiente para 12 meses sin ingresos?</li>
+<li><b>Oportunidades</b> (Externo +): ¿Qué tendencias puedes aprovechar? ¿Hay cambios legales o tecnológicos que te favorecen? ¿Existen nichos desatendidos?</li>
+<li><b>Amenazas</b> (Externo −): ¿Quiénes son tus competidores más fuertes? ¿Qué factores externos podrían dañarte? ¿Qué tan fácil es copiar tu idea?</li>
+</ol>
+
+<div class="foda-wrap">
+<table class="foda-table">
+<tr><td class="fh" colspan="2">MATRIZ FODA · Mínimo 3 elementos por cuadrante</td></tr>
+<tr>
+<td class="fp">FORTALEZAS<span class="fs">Interno · Positivo · Controlable</span></td>
+<td class="fp">OPORTUNIDADES<span class="fs">Externo · Positivo · No controlable</span></td>
+</tr>
+<tr>
+<td>Lo que ya tienes y haces bien.<br><em>Ej: marca reconocida, equipo experto,<br>patente, ubicación estratégica.</em></td>
+<td>Lo que el mercado te ofrece.<br><em>Ej: nearshoring México, crecimiento<br>e-commerce, incentivos fiscales.</em></td>
+</tr>
+<tr>
+<td class="fn">DEBILIDADES<span class="fs">Interno · Negativo · Controlable</span></td>
+<td class="fn">AMENAZAS<span class="fs">Externo · Negativo · No controlable</span></td>
+</tr>
+<tr>
+<td>Lo que debes mejorar o adquirir.<br><em>Ej: capital limitado, falta de experiencia,<br>sin local físico.</em></td>
+<td>Lo que puede dañarte desde afuera.<br><em>Ej: inflación, nuevo competidor,<br>cambios en regulaciones.</em></td>
+</tr>
+</table>
+</div>
+
+<div class="tip"><b>Regla de oro:</b> Un FODA incómodo es un FODA útil. No te autoengañes.</div>
+</div>
+
+<!-- SECCIÓN 3 -->
+<div class="section" id="s3">
+<div class="sec-num">3</div>
+<h2>Estructura Organizacional</h2>
+<div class="sec-desc">Sesión 3 (1.4–1.6) · Niveles jerárquicos, organigrama e integración de RH</div>
+
+<div class="hook">¿Quién hace qué en tu empresa? Una estructura clara evita el caos, define responsabilidades y permite escalar sin romperse.</div>
+
+<h3>Niveles Jerárquicos</h3>
+<ol>
+<li>¿Quién define el rumbo y toma las decisiones estratégicas? → Nivel directivo: fundador, CEO, socios.</li>
+<li>¿Quién coordina y supervisa las áreas? → Nivel gerencial: gerentes de marketing, operaciones, finanzas.</li>
+<li>¿Quién ejecuta las tareas diarias? → Nivel operativo: empleados, supervisores, vendedores.</li>
+<li>¿Qué nivel es indispensable desde el inicio y cuál puede esperar al crecimiento?</li>
+<li>¿Cómo fluye la comunicación entre niveles? ¿Vertical, horizontal o ambas?</li>
+</ol>
+
+<h3>Organigrama</h3>
+<ol>
+<li>¿Qué tipo de estructura se adapta mejor a tu negocio? — Funcional (por deptos.) · Divisional (por producto/región) · Matricial · Plana.</li>
+<li>¿Cuántas áreas o departamentos necesitas desde el día 1? ¿Y en el año 2?</li>
+<li>¿Cuáles son los 3 puestos que no pueden faltar en tu primer año?</li>
+<li>¿Quién reporta a quién? Define las líneas de autoridad con claridad.</li>
+<li>¿Cómo evoluciona tu organigrama si duplicas ventas en 2 años?</li>
+</ol>
+
+<div style="text-align:center;font-weight:600;color:var(--navy);font-size:.85rem;margin-top:.8rem;">Ejemplo — Organigrama Funcional</div>
+
+<div class="org">
+  <div class="org-box top">Director General</div>
+  <div style="display:flex;flex-direction:column;align-items:center;width:100%;">
+    <div style="width:1.5px;height:18px;background:var(--gold);"></div>
+    <div style="display:flex;align-items:center;width:100%;max-width:440px;">
+      <div style="flex:1;height:1.5px;background:var(--gold);"></div>
+      <div style="width:1.5px;height:16px;background:var(--gold);"></div>
+      <div style="width:1.5px;height:16px;background:var(--gold);"></div>
+      <div style="width:1.5px;height:16px;background:var(--gold);"></div>
+      <div style="flex:1;height:1.5px;background:var(--gold);"></div>
+    </div>
+  </div>
+  <div style="display:flex;gap:20px;justify-content:center;margin-top:-1px;flex-wrap:wrap;">
+    <div class="org-box">Gerente de<br>Marketing</div>
+    <div class="org-box">Gerente de<br>Operaciones</div>
+    <div class="org-box">Gerente de<br>Finanzas</div>
+  </div>
+</div>
+<div class="org-label">↑ Nivel Directivo &nbsp;|&nbsp; ↑ Nivel Gerencial &nbsp;|&nbsp; Nivel Operativo: colaboradores debajo de cada gerencia</div>
+
+<h3>Integración de Recursos Humanos</h3>
+<ol>
+<li>¿Qué habilidades técnicas y blandas necesita cada puesto? Haz una lista por puesto.</li>
+<li>¿Cómo encontrarás a las personas adecuadas? — Bolsas de trabajo, LinkedIn, universidades, freelancers.</li>
+<li>¿Cuántas personas necesitas al inicio? ¿Y en 2 años si el negocio crece al doble?</li>
+<li>¿Qué capacitación necesitará tu equipo durante el primer mes?</li>
+<li>¿Cómo retendrás a tu talento clave? — Sueldo, ambiente, crecimiento, flexibilidad, propósito.</li>
+<li>¿Hay funciones que puedas tercerizar al inicio? — Contabilidad, diseño, logística, desarrollo web.</li>
+</ol>
+</div>
+
+<!-- SECCIÓN 4 -->
+<div class="section" id="s4">
+<div class="sec-num">4</div>
+<h2>Estrategia Competitiva</h2>
+<div class="sec-desc">Sesión 5 (2.3) · Estrategias genéricas de Porter y ventaja competitiva</div>
+
+<div class="hook">¿Cómo vas a ganarle a la competencia? No basta con ser bueno. Necesitas una estrategia clara, defendible y que tus clientes puedan explicar.</div>
+
+<h3>Define tu estrategia</h3>
+<ol>
+<li>¿Vas a competir por precio o por diferenciación? ¿A todo el mercado o a un nicho? Elige un cuadrante de Porter.</li>
+<li><b>Si vas por costos:</b> ¿qué te permite operar más barato que tus rivales? ¿Tecnología, economías de escala, proveedores exclusivos, automatización?</li>
+<li><b>Si vas por diferenciación:</b> ¿qué ofreces que sea único y por lo que los clientes paguen más? ¿Calidad, diseño, experiencia, estatus, servicio?</li>
+<li><b>Si vas por un nicho:</b> ¿por qué ese segmento está desatendido? ¿Qué sabes de él que las grandes ignoran?</li>
+<li>¿Cuál es tu ventaja competitiva en una sola frase? Si no la puedes resumir, no la tienes clara.</li>
+<li>Esa ventaja: ¿es única (difícil de copiar)? ¿Es sostenible (durará)? ¿Es superior (mejor que la competencia)?</li>
+<li>¿Qué harás el día que un competidor grande entre a tu mercado con el doble de presupuesto?</li>
+<li>Identifica al menos 2 competidores directos. ¿Qué hacen bien? ¿Qué hacen mal? ¿Qué brecha vas a ocupar tú?</li>
+</ol>
+
+<div class="porter-wrap">
+<table class="porter-table">
+<tr>
+<td style="border:none;background:transparent"></td>
+<td class="ph">Ventaja: COSTO BAJO</td>
+<td class="ph">Ventaja: DIFERENCIACIÓN</td>
+</tr>
+<tr>
+<td class="ps">Mercado<br>AMPLIO</td>
+<td><b>Liderazgo en costos</b><br><br><em>Walmart · Viva Aerobus<br>BIC</em></td>
+<td><b>Diferenciación</b><br><br><em>Apple · Starbucks<br>Nike</em></td>
+</tr>
+<tr>
+<td class="ps">Mercado<br>SEGMENTO</td>
+<td><b>Enfoque en costos</b><br><br><em>Marcas blancas<br>Aerolíneas regionales</em></td>
+<td><b>Enfoque en<br>diferenciación</b><br><br><em>Tesla (inicios)<br>Hoteles boutique</em></td>
+</tr>
+</table>
+</div>
+
+<div class="tip"><b>Advertencia de Porter:</b> No intentes ser la opción más barata y la más premium al mismo tiempo. Las empresas sin posicionamiento claro quedan atrapadas "en la mitad" y suelen desaparecer.</div>
+</div>
+
+<!-- RÚBRICA -->
+<div class="section" id="s5">
+<div class="sec-num">5</div>
+<h2>Rúbrica de Evaluación</h2>
+<div class="sec-desc">Calificación máxima: 15 puntos · 12 de contenido + 3 de puntualidad</div>
+
+<div class="rubric-wrap">
+<table class="rubric">
+<tr>
+<th style="width:18%">Criterio</th>
+<th style="width:27%">3 pts — Completo</th>
+<th style="width:27%">2 pts — Parcial</th>
+<th style="width:20%">1 pt — Insuficiente</th>
+<th style="width:8%">Pts</th>
+</tr>
+<tr>
+<td class="crit">1. Fundamentación</td>
+<td>Define concepto, clasifica en los 4 criterios y establece los 3 tipos de objetivos. Coherente con el giro.</td>
+<td>Define 2 de los 3 elementos o lo hace con poca claridad.</td>
+<td>Omite la mayoría. Solo menciona el nombre.</td>
+<td class="pts">/3</td>
+</tr>
+<tr>
+<td class="crit">2. Planeación estratégica</td>
+<td>Visión, misión, 5+ valores, objetivos SMART y FODA completos y coherentes entre sí.</td>
+<td>Faltan 1-2 elementos o hay poca coherencia.</td>
+<td>Faltan 3+ elementos. Contenido genérico o copiado.</td>
+<td class="pts">/3</td>
+</tr>
+<tr>
+<td class="crit">3. Estructura organizacional</td>
+<td>3 niveles jerárquicos, organigrama con tipo justificado, integración de RH detallada (perfiles, reclutamiento, capacitación).</td>
+<td>2 de 3 elementos o el organigrama está incompleto o sin justificación.</td>
+<td>Omite 2+ elementos. Organigrama ausente o incorrecto.</td>
+<td class="pts">/3</td>
+</tr>
+<tr>
+<td class="crit">4. Estrategia competitiva</td>
+<td>Elige y justifica con argumentos sólidos una estrategia de Porter, define ventaja competitiva (única, sostenible, superior) e identifica 2+ competidores.</td>
+<td>Estrategia con justificación débil. Ventaja vaga o no identifica competidores claros.</td>
+<td>Sin estrategia clara. No analiza competencia.</td>
+<td class="pts">/3</td>
+</tr>
+<tr>
+<td class="crit">5. Entrega a tiempo</td>
+<td>Máximo el <b>16 de agosto de 2026</b></td>
+<td>Entre el <b>17 y 23 de agosto de 2026</b></td>
+<td>Entre el <b>24 y 30 de agosto de 2026</b></td>
+<td class="pts">/3</td>
+</tr>
+<tr class="tot">
+<td colspan="4">CALIFICACIÓN TOTAL</td>
+<td>/15</td>
+</tr>
+</table>
+</div>
+
+<div class="next-box">
+<b>Próximos pasos:</b> Los pilares de <b>Dirección</b> (liderazgo, motivación, comunicación) y <b>Control</b> (KPIs, Balanced Scorecard, mejora continua) no se desarrollan aquí. Se trabajarán en el Avance 2 del proyecto, sesiones 12 a 15.
+</div>
+
+<div class="foot">LNI · Proceso Administrativo · UNICEBA · Ing. Rodolfo Ramírez</div>
+</div>
+
+</div>
+</body>
+</html>
